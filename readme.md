@@ -1,4 +1,12 @@
-# Melanoma Image Analysis
+<div align="center">
+
+<img src="https://capsule-render.vercel.app/api?type=waving&height=180&color=0:111133,50:6d28d9,100:0891b2&text=Melanoma%20Image%20Analysis&fontSize=40&fontColor=ffffff" width="100%" alt="Melanoma Image Analysis" />
+
+![Status](https://img.shields.io/badge/Status-Work%20in%20Progress-0891b2?style=for-the-badge)
+![Computer Vision](https://img.shields.io/badge/Computer-Vision-6d28d9?style=for-the-badge)
+![Medical Imaging](https://img.shields.io/badge/Medical-Imaging-111133?style=for-the-badge)
+
+</div>
 
 > **Status: work in progress.** This repository is an early-stage research workspace and does not yet contain a trained model, dataset, or runnable pipeline.
 
@@ -8,10 +16,18 @@ This project explores computer vision and medical image processing methods for a
 
 ## Focus areas
 
-- Medical image preprocessing and augmentation
-- Skin-lesion segmentation and region-of-interest extraction
-- Deep learning for image classification
-- Careful evaluation, error analysis, and reproducibility
+- 🩻 Medical image preprocessing and augmentation
+- 🎯 Skin-lesion segmentation and region-of-interest extraction
+- 🧠 Deep learning for image classification
+- 📏 Careful evaluation, error analysis, and reproducibility
+
+## Tech stack
+
+<div align="center">
+
+<img src="https://skillicons.dev/icons?i=python,pytorch,tensorflow,opencv,sklearn&theme=dark" alt="Tech stack" />
+
+</div>
 
 ## Roadmap
 
@@ -28,4 +44,6 @@ This is a research and learning project. It is **not a medical device** and must
 
 [Osameh Zabihizadeh](https://github.com/OsamehCode) — Software Engineer at Vision Vanguard, working in AI & Machine Learning, Computer Vision, and AI Agents.
 
-[LinkedIn](https://www.linkedin.com/in/osameh-zabihizadeh)
+[![LinkedIn](https://img.shields.io/badge/LinkedIn-Connect-0A66C2?style=for-the-badge&logo=linkedin&logoColor=white)](https://www.linkedin.com/in/osameh-zabihizadeh)
+
+<img src="https://capsule-render.vercel.app/api?type=waving&height=100&color=0:0891b2,50:6d28d9,100:111133&section=footer" width="100%" alt="Footer wave" />
